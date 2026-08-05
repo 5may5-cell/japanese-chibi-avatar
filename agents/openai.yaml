@@ -1,0 +1,4 @@
+interface:
+  display_name: "Japanese Chibi Avatar"
+  short_description: "Turn portraits into cute minimalist chibi avatars and stickers."
+  default_prompt: "Use $japanese-chibi-avatar to turn my uploaded photo into a Japanese chibi avatar and a matching emoji-style sticker."
